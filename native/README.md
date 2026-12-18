@@ -131,3 +131,13 @@ python3 tests/verify_intro.py ../intro-frames ../intro-replay
 Para empaquetar el proyecto después de compilar ambos sistemas, ejecuta
 `./release.sh`. Necesitas Bash, tar, gzip y zip. Los tres archivos de salida
 se guardan en la raíz del proyecto.
+
+Para comprobar que el dispositivo de audio procesa los dos efectos de la
+intro y el sonido de la transición, usa esta prueba con el controlador
+simulado de SDL. Comprueba el consumo de muestras, sin evaluar el volumen
+o la salida física del equipo.
+
+```sh
+g++ -std=c++20 -O2 -I../sdl-linux/include tests/intro_audio.cpp -L../sdl-linux/lib -lSDL3 -o ../intro-audio-test
+(cd Linux && SDL_AUDIO_DRIVER=dummy LD_LIBRARY_PATH="$PWD" ../../intro-audio-test)
+```

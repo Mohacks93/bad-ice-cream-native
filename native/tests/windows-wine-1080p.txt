@@ -1,0 +1,1 @@
+direct3d 137.906 FPS (720 frames), target 144 FPS, 720 position changes, 156 simulation steps

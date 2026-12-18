@@ -1,0 +1,34 @@
+Bad Ice Cream · C++20 y SDL3 · x86-64
+
+Extrae la carpeta completa. Abre BadIceCream.exe en Windows o ejecuta
+./BadIceCream en Linux. Conserva la biblioteca SDL3 y los archivos de
+recursos junto al programa. Linux requiere glibc 2.38 o superior y una
+libstdc++ compatible. Se ha probado en Debian 13.
+
+El juego arranca a la resolución del escritorio. La cámara aprovecha el
+ancho de la pantalla y mantiene las proporciones. En mapas pequeños se
+ven los límites originales y la nieve exterior. Intro salta la introducción.
+
+Usa el ratón en los menús. El primer jugador se mueve con las flechas y
+crea o rompe hielo con Espacio o Intro. El segundo usa WASD y F.
+P pausa la partida, R reinicia el nivel, M cambia la música, F11 alterna
+entre ventana y pantalla completa y F3 muestra los FPS. Esc vuelve atrás.
+El progreso se guarda localmente en la carpeta de preferencias del usuario.
+
+El motor dibuja posiciones intermedias entre los 30 pasos de simulación
+por segundo. La intro apunta a 165 FPS y la partida a 144 FPS. Si la
+frecuencia activa de la pantalla es mayor, se usa esa frecuencia. El rendimiento efectivo depende del equipo. Medir-FPS genera
+rendimiento.csv en la carpeta del juego si tienes permiso de escritura.
+
+El juego es nativo y se ejecuta sin Flash, SWF ni Ruffle. Los recursos
+gráficos y sonoros se convirtieron antes de compilar. El port incluye 40
+mapas, modos de uno y dos jugadores y las demostraciones animadas de ayuda.
+Conserva la cadencia original de los dibujos. El movimiento de personajes
+y cámara se calcula en cada presentación.
+
+La equivalencia completa sigue pendiente de verificación. Pueden variar
+la trayectoria de los enemigos, la sincronización de efectos, la mezcla
+de transparencias y algunas pantallas. Los récords en línea no están
+disponibles. No se ha comprobado que se puedan completar todos los niveles.
+
+Juego y recursos originales de Nitrome. Licencia de SDL3 en SDL3-LICENSE.txt.

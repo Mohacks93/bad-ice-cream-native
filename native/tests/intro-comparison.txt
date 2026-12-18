@@ -1,0 +1,2 @@
+256 reference frames, 219 pixel-exact, maximum channel error 3/255
+OK: 8 distinct samples during the shine, 3 aspect ratios without gaps, credit centred

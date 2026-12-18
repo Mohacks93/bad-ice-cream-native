@@ -1,0 +1,1 @@
+OK: 11 enemy types, fruit, fire, collisions, ice, 30-500 Hz, 40 maps x 2 modes, level 24 teleportation

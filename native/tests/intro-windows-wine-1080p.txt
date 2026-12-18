@@ -1,0 +1,1 @@
+direct3d 162.169 FPS (1379 presentations in 8.50349 s), target 165 FPS

@@ -1,0 +1,1 @@
+opengl 142.456 FPS (720 frames), target 144 FPS, 720 position changes, 152 simulation steps

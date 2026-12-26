@@ -1,16 +1,15 @@
-# Historial de cambios
+# Changelog
 
-## 0.1.0 — Versión de prueba
+## 0.1.0 — Experimental release
 
-Primera entrega del port nativo en C++20 y SDL3 para Linux y Windows x86-64.
+The first native C++20 and SDL3 builds for Windows x64 and Linux x86-64 include 40 maps, solo play and local two-player co-op.
 
-- Cámara panorámica adaptada a la resolución de escritorio. Los laterales muestran el escenario con el mismo desplazamiento que el centro.
-- Introducción de Nitrome recompuesta desde las capas del escenario original, con crédito inferior y brillo enmascarado. Medición independiente con `--test-intro`.
-- Ajuste del botón Continue en la ayuda. Los indicadores laterales ya no se superponen con la flecha.
-- El impacto de la animación de muerte se reproduce una vez, también en las hogueras.
-- Transición de chocolate al reiniciar y avanzar. El cambio de mapa ocurre con la pantalla cubierta.
-- Corrección de las sombras sobre baldosas de fuego, hogueras y flechas.
-- Revisión de las rutas de persecución y los saltos de enemigos voladores.
-- Pruebas de simulación, menús y composición de fotogramas.
+- The widescreen camera follows the map at desktop resolution.
+- The Nitrome intro uses the original stage layers, masked shine and footer credit. Run `--test-intro` to measure it separately.
+- The tutorial’s Continue markers clear the navigation arrow.
+- The death impact plays once, including on campfires.
+- The chocolate wipe covers the screen before restarting or advancing.
+- Shadows now appear under hot tiles, campfires and arrows.
+- Pursuit paths and flying enemies’ jump decisions have been revised.
 
-Consulta el [informe](native/tests/INFORME.md) para conocer el alcance de las pruebas.
+Timing, transparency and enemy routes can still differ from the original. See the [test report](native/tests/REPORT.md) for coverage and limitations.

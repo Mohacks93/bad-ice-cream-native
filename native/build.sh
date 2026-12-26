@@ -15,7 +15,7 @@ args=(-std=c++20 -O3 -Wall -Wextra -I"$SDL_PREFIX/include")
 cp "$SDL_PREFIX/$lib" "$out/"
 cp "$SDL_PREFIX/share/licenses/SDL3/LICENSE.txt" "$out/SDL3-LICENSE.txt"
 cp -r assets/. "$out/"
-cp LEEME.txt "$out/"
+cp README.txt LEEME.txt "$out/"
 if [[ $target == linux ]]; then
  "$compiler" "${args[@]}" test.cpp -o ../.build/test-native
  ../.build/test-native
